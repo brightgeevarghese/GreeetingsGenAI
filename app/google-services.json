@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "268448502967",
+    "project_id": "mygenimage-46e06",
+    "storage_bucket": "mygenimage-46e06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268448502967:android:50de9c4af8fc7d0269e932",
+        "android_client_info": {
+          "package_name": "com.bright.mygenimage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrEROj_CcUfYwHy2tOgnd3OVUrBPXr7_Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
